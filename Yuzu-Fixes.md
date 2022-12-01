@@ -9,6 +9,7 @@ Hyrule Warriors Age of Calamity
 
 ![EWBX4Jb 1](https://user-images.githubusercontent.com/10351221/204956265-927e4630-04a2-494a-b21b-c6314e1a2417.png)
 
+(DID NOT FIX YET!)
 
 CPU Auto
 
